@@ -20,7 +20,7 @@ A wall shelf shaped like an oyster mushroom. The top is flat for small things un
 - Filament used: 364 g for the cap and the wall mount together
 - Print time: 12 h 19 min for both parts in one job, 800 layers
 - Layer height, walls, infill: 0.2 mm layers. Cap at 4 walls and 25% infill, wall mount at 5 walls and 100% infill
-- Supports: none
+- Supports: none. The cap's 3MF has them switched on; I printed without.
 
 This is a first print and the design is unfinished. Nobody has checked it for strength, so use it for light things only and have someone qualified look at it before trusting it with anything heavy or breakable.
 
