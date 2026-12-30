@@ -19,6 +19,7 @@ Newest first.
 | Date | Model | Files | Write-up |
 |---|---|---|---|
 | 2026-12-30 | Mushroom shelf, first print | [2026-12-30-mushroom-shelf](2026-12-30-mushroom-shelf/) | [Mushroom shelf - the first print](https://blog.abluestar.com/mushroom-shelf-first-print/) |
+| 2026-12-23 | Desktop organizer | [2026-12-23-desktop-organizer](2026-12-23-desktop-organizer/) | [Desktop organizer](https://blog.abluestar.com/desktop-organizer/) |
 
 ## License
 
