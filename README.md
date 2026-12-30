@@ -20,4 +20,8 @@ Newest first.
 |---|---|---|---|
 | 2026-12-30 | Mushroom shelf, first print | [2026-12-30-mushroom-shelf](2026-12-30-mushroom-shelf/) | [Mushroom shelf - the first print](https://blog.abluestar.com/mushroom-shelf-first-print/) |
 
+## License
+
+Everything in this repo is released under [CC0 1.0 Universal](LICENSE), a public domain dedication. Use the models however you like. No attribution needed.
+
 u/funvill - abluestar.com
