@@ -16,9 +16,10 @@ A small wall shelf shaped like a cluster of oyster mushrooms. The main cap has a
 
 - Printer: Bambu Lab P3C
 - Filament: PLA, cocoa brown
-- Filament used: 126 g
-- Print time: 4 h 11 min
-- Layer height, walls, infill: 0.2 mm layers. Cap at 3 walls and 10% infill, wall plate at 5 walls and 100% infill. The 3MF has the cap saved at 15% infill; I printed it at 10%.
+- Filament used: 126 g for the cap and the wall plate together
+- Print time: 4 h 11 min for both parts in one job
+- Layer height, walls, infill: 0.2 mm layers. Cap at 3 walls and 10% infill, wall plate at 5 walls and 100% infill. The 3MF has the cap saved at 15% infill; I changed it to 10% afterwards.
+- Supports: none
 
 The design is unfinished. Nobody has checked it for strength, so use it for light things only and have someone qualified look at it before trusting it with anything heavy or breakable.
 
