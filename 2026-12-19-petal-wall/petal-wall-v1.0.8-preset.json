@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "generator": "1.0.8",
+  "params": {
+    "outline": "hex",
+    "rings": 2,
+    "diameter": 150,
+    "panelWidth": 300,
+    "panelHeight": 200,
+    "hexSize": 50,
+    "depth": 16,
+    "shape": "agave",
+    "reach": 1.6,
+    "widthRatio": 0.6,
+    "tipSharpness": 0.6,
+    "ridgeCup": 0.35,
+    "tipCurl": 0.3,
+    "thickness": 2.5,
+    "blendSize": 0.8,
+    "tiltCentre": 65,
+    "tiltRim": 50,
+    "lean": "out",
+    "twist": 0,
+    "ringCount": 2,
+    "extraReach": 0,
+    "minWall": 1.2,
+    "clearance": 0.15,
+    "ledHole": 12.2,
+    "numbers": false,
+    "seed": 0
+  }
+}
